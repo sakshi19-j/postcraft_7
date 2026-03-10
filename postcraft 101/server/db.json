@@ -1,0 +1,35 @@
+{
+  "scheduled": [
+    {
+      "id": "e4d3dcb6-eda4-493e-9716-871e057de072",
+      "runAt": 1772955240000,
+      "data": {
+        "platforms": [
+          "instagram"
+        ],
+        "mediaUrl": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1080&q=80",
+        "mediaType": "image",
+        "captions": {
+          "instagram": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen",
+          "linkedin": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen",
+          "twitter": "Make the switch to eco-friendly living with our reusable bamboo straws 🌿💚! Ditch single-use plastics and join the movement towards a more sustainable future 🌎 #EcoFriendly #Sustainability #GoGreen"
+        }
+      },
+      "status": "done",
+      "publishedAt": 1772955248088
+    }
+  ],
+  "instagram": {
+    "token": "EAALZBxoLVzlwBQ4lZAgEZCSBKZBZAygWnPsVTpWEURGE4PeYS8ZBusZCoskclGjoezRp3pWBZBgKwLqdAYrIjPlyOua0vJ5ULq7rqiOZCPnjYNmZAbUyAwPIoBIjIsyRpbIWUlv6vvOmlcxzChZBUFyGQ3VXbP7DG2OUiRqhudlZBnExEEAP6k7SPg3PyDaeE7YBavHyWUvOAeGK",
+    "expiry": 1778314340079,
+    "accountId": "17841459216577968"
+  },
+  "facebook": {
+    "token": "EAALZBxoLVzlwBQ7RikorOy33fZAjf6VZBS4hVEEZC0iPU5hfbsYnyjJbfxysMeCIs3h4JUdqpxnJ8GhIlhStHdejOgZBvZAaYBg3hYxjNacxSrgqfJZBRVOYYFNNhDUE8QRi8f48x9Oj9YhrEQfeye1wlJMW7Jpwa8lcWNQZBmLytA0SNnXfggi0YTHmX6Fal4X42Ldr3GIfdZBvfHbhGOOZAnO4FZBMBM67nf7hsbllls0ZAXDh",
+    "pageId": "1080116745173859"
+  },
+  "linkedin": {
+    "token": "AQU_s5_GH9uJIn207rS2WTc77JDboLNmBgzOvDGJiq3YiKY1n5MxnTeHID03udgeVVLDwxC19jMRs0P-pwj0zTbZLK2_y6DV_5jgi6XgXn_SfYpyuQHH51xkLlmyuAKz4Ubb0wK-oK0B_CPfLzyjq1hpaNSgdoAQx4ji2xJGvlO0qQjQKhNk2Fr9wUtuCIFi3fm_dtDXYR8dEGP7ShlluVWUzRaae8g7-Cad3BbhHoVf6vG5RK93bN9LUczusWxxh-m65oRR2ucfMd2WGWbLCpE9mMOFOVe1nSD1oYjtrZzMWC6tohpdxJgxGlcF8V1rnYu28GOrB_N0U6Sn4vigC10NcoNgHA",
+    "urn": "urn:li:person:rXnM4z6IqC"
+  }
+}
